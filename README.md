@@ -53,14 +53,5 @@
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
 </p>
 
-### 📊 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=hanemNaga&show_icons=true&theme=tokyonight&hide_border=true" alt="Karim's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=hanemNaga&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
-
-<p align="left">
-  <a href="https://komarev.com/ghpvc/?username=hanemNaga&style=for-the-badge">
-    <img src="https://komarev.com/ghpvc/?username=hanemNaga&style=for-the-badge&color=38BDF8" alt="Profile Views"/>
   </a>
 </p>
